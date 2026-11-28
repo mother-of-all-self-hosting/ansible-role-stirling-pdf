@@ -65,6 +65,7 @@
               {{ stirling_pdf_container_network }}
           register: stirling_pdf_network_deletion_result
           changed_when: stirling_pdf_container_network in stirling_pdf_network_deletion_result.stdout
+          failed_when: stirling_pdf_network_deletion_result.rc != 0 and 'not found' not in stirling_pdf_network_deletion_result.stderr
 
 - name: Check existence of Stirling PDF local data path
   ansible.builtin.stat:
