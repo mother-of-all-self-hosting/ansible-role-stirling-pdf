@@ -130,5 +130,7 @@
         or stirling_pdf_config_file_result.changed | default(false)
         or stirling_pdf_container_image_pull_result_ansible_module.changed | default(false)
         or stirling_pdf_container_image_pull_result_command.changed | default(false)
+        or stirling_pdf_network_creation_result_ansible_module.changed | default(false)
+        or stirling_pdf_network_creation_result_command.changed | default(false)
         or stirling_pdf_systemd_service_result.changed | default(false)
       }}
